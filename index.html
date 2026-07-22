@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haunted's Catalog</title>
+  <style>
+.media {
+    height: 135px;
+    width: 95px;
+    opacity: 75%;
+    user-select: none;
+    margin-left: 5.5px;
+}
+.media:hover {
+    opacity: 100%;
+}
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 35px;
+  color: #513c28;
+  margin: 0;
+  padding: 10px 10px 0px 10px;
+  user-select: none;
+}
+header {
+  font-family: "Sans-serif Bold";
+  margin: 7px 7px 0px 7px;
+  padding: 5px;
+  text-align: center;
+  background-image: url("https://i.pinimg.com/1200x/35/9c/a1/359ca16c6bc8a116f23693401535d41f.jpg");
+  background-repeat: repeat;
+  border: 1.5px solid #513c28;
+  background-color: #f3efdc;
+}
+h2 {
+  font-family: "Sans-serif";
+  font-size: 28px;
+  color: #513c28;
+  margin-top: 0;
+  user-select: none;
+  text-decoration-line: underline;
+}
+h3 {
+    font-size: 
+    font-family: "Times New Roman", Times, serif;
+    color: #513c28#FCEDBA;
+} 
+p {
+  font-family: "Sans-serif";
+  color: #87684b;
+  font-size: 16px;
+}
+.p1 {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  display: block;
+  overflow: hidden;
+}
+br {
+  user-select: none;
+}
+body {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  background-image: url("https://sodahaunt.neocities.org/photos/library_wallp.jpg");
+  background-repeat: repeat;
+  background-color: #edf1e6;
+}
+.info {
+    flex-direction: column;
+    width: 85%;
+    overflow: clip;
+    display: flex;
+}
+.text1 {
+  background-color: #fcedba;
+  margin-top: 7px;
+  margin-right: 7px;
+  margin-bottom: 7px;
+  padding: 7px;
+  height: 20vh;
+  max-height: 180px;
+  border: 1.5px solid #513c28;
+  background-image: url("https://sodahaunt.neocities.org/photos/library_banner.png");
+}
+.text2 {
+  background-color: #fcedba;
+  margin-right: 7px;
+  margin-bottom: 7px;
+  padding: 7px;
+  border: 1.5px solid #513c28;
+}
+.layer1 {
+  background-color: #e8b17a;
+  border: 2px solid #513c28;
+  max-width: 950px;
+  height: auto;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+.border {
+  padding: 20px;
+  background-color: #44200F;
+  width: 1;
+  display: flex;
+  flex-direction: column;
+}
+img {
+  margin: 0;
+  padding: 0;
+  opacity: 70%;
+  user-select: none;
+  flex-shrink: 1;
+    border: 1.5px solid #513c28;
+}
+.sidebar1 {
+  width: 15%;
+  height: auto;
+  background-color: #aa8461;
+  margin: 7px;
+  padding: 10px;
+  border: 2px dashed #513c28;
+  flex-shrink: 1;
+}
+a {
+color: #FCEDBA;
+background-color: 
+}
+a:hover {
+  text-shadow: 0 0 3px #f7f0de;
+}
+.layout {
+  display: flex;
+  flex: 1;
+  flex-shrink: 1;
+}
+.box {
+  background-color: #f7bf8a;
+  padding: 10px 25px 10px 10px;
+  border: 2px dashed #513c28;
+  overflow-y: scroll;
+  height: 660px;
+  max-width: 1000px;
+  background-image: url("https://i.pinimg.com/736x/ae/47/d8/ae47d84a654eab6cd0f61d9db4d2ab99.jpg")
+}
+.column {
+flex-direction: column; 
+}
+table, th, td {
+border: 1.5px solid black;
+border-collapse: collapse;
+font-size: 16px;
+background-color: #fffaed;
+width: 100%;
+}
+th, td {
+padding: 5px;
+}
+th, td:hover {
+ background-color: #ffffff;   
+}
+.logdate {
+    font-weight: bold;
+}
+  </style>
+  <script>
+function show(shown, hidden) {
+  document.getElementById(shown).style.display='block';
+  document.getElementById(hidden).style.display='none';
+  return false;
+}
+</script>
+</head>
+<body>
+<div class="border">
+<img src="https://sodahaunt.neocities.org/photos/banner.png" style="opacity: 100%; width: 500px; border: 0px; margin: auto; align-items: center;">
+  <div class="layer1">
+  <div class="layout">
+    <sidebar class="sidebar1">
+      <h3>MEDIA LOG</h3>
+        <a href="#" onclick="return show('Page1','Page2');">Main Menu</a><br>
+        <a href="#" onclick="return show('Page2','Page1');">Obsession (2026)</a><br>
+    </sidebar>
+    <div class="info">
+        <div class="text1">
+        </div>
+         <article id="Page1" class="text2">
+              <h2>favourite media reviews</h2>
+                <p>
+                a small, microblog-like webpage to record recently watched movies, TV shows, and other pieces of media. i've recently taken a liking to horror films, but i also enjoy watching anime/cartoon series as well. this is a small site for me to track everything i've watched and plan what to see next.
+                </p>
+                    <div style="align-items: center; user-select: none;">
+                    <br><img src="https://m.media-amazon.com/images/M/MV5BNTA5ZWMwNmYtNWI1ZS00NDRlLTkxNzktMzdhZDU2ZDhjNDJmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" class="media">
+                    <img src="https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/12/IMG_1021-scaled.jpeg" class="media">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png" class="media">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png" class="media">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/66/A_Minecraft_Movie_poster.jpg/250px-A_Minecraft_Movie_poster.jpg" class="media">
+                    <img src="https://i.ebayimg.com/images/g/BOgAAOSw0KtfjJkM/s-l400.jpg" class="media">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTczNjkyNzE4OF5BMl5BanBnXkFtZTcwOTI4NzUxMQ@@._V1_.jpg" class="media">
+                    </div>
+                <br><br>
+                    <div>
+                        <table>
+                            <tr>
+                                <th style="background-color: #DDB159; padding-right: 50px;">Name</th>
+                                <th style="background-color: #DDB159; padding-right: 50px;">Date</th>
+                                <th style="background-color: #DDB159; padding-right: 50px;">Genre</th>
+                                <th style="background-color: #DDB159; padding-right: 50px;">Status</th>
+                                <th style="background-color: #DDB159; padding-right: 50px;">Rating</th>
+                            </tr>
+                            <tr>
+                            	<td class="logdate">Ghost in the Shell</td>
+                            	<td>June 2026</td>
+                            	<td>Anime</td>
+                            	<td>Watching</td>
+                            	<td>?/10</td>
+                            </tr>
+                            <tr>
+                            	<td class="logdate">Obsession (2026)</td>
+                            	<td>June 2026</td>
+                            	<td>Movie</td>
+                            	<td>Finished</td>
+                            	<td>8.9/10</td>
+                            </tr>
+                            <tr>
+                            	<td class="logdate">Backrooms</td>
+                            	<td>May 2026</td>
+                            	<td>Movie</td>
+                            	<td>Finished</td>
+                            	<td>9.2/10</td>
+                            </tr>
+                            <tr>
+                            	<td class="logdate">Gunsmith Cats</td>
+                            	<td>May 2026</td>
+                            	<td>Anime</td>
+                            	<td>Watching</td>
+                            	<td>?/10</td>
+                            </tr>
+                            <tr>
+                            	<td class="logdate">Death Note</td>
+                            	<td>April 2026</td>
+                            	<td>Anime</td>
+                            	<td>Finished</td>
+                            	<td>7.5/10</td>
+                            </tr>
+                        </table>
+                    </div>
+            </article>
+            <article id="Page2" class="text2" style="display: none;">
+                <h2>Obsession (2026)</h2>
+                <div style="font-size: 20px;">
+                <p><mark>[Spoilers!]</mark> <em>This article assumes you have already watched the movie or don't care about getting the ending spoiled.</em> <b>Be warned!</b></p>
+                
+                <img src="https://i.pinimg.com/736x/65/9b/d4/659bd4a3b18db5ee578cb300056e91f8.jpg" style="float: right; max-width: 150px; margin: 5px; opacity: 95%; border: 1.5px solid black;">
+                
+                <p>This isn't a professional movie review, but moreso a jumbled mess of my own thoughts/opinions. Warning for mention of self-harm/suicide</p>
+                <p>
+                One of the scariest movies I've ever watched recently, despite me thinking I'd fall asleep halfway through. I don't think any other film can capture the exact style of Obsession. I thought it would be another generic horror movie, with some manic psychopathic girlfriend or stalker that gets sent to jail by the end. But no. It felt a little too real. A little too mixed in with modern society's social issues to ignore.
+                </p>
+                <img src="https://i.pinimg.com/236x/f3/98/2f/f3982f1d2fdc6707b59c4ac449e2ecdc.jpg" style="float: left; max-width: 250px; margin-right: 10px; opacity: 95%; border: 1.5px solid black;">
+                <p>To brush aside some obvious stuff, I really liked the cinematography. The lighting and colour grading were all really fantastic and kind of had some 2010's vibes to it? Though it might be because I watched it on my laptop with a pretty low resolution (iykyk) so that might've been why. There was a bunch of shorts I saw after about how Sarah always appears on Bear's right side, and Nikki always appears on the left, and that one bar scene when they were playing Truth or Dare or something and Bear had to kiss the person on his left Nikki just pulled Sarah aside which kind of foreshadowed her taking over Sarah's space(???) <small>Not sure if I explained that well but theres a reel somewhere about it</small>
+                </p>
+                <p>No one in this movie is inherently a good person. Bear for obvious reasons, and all his co-workers for not telling him that Nikki and Ian were getting together behind his back. I guess it's supposed to be a reflection of real-life in some sort of way but I guess that's why no one gets a happy ending. Not saying that Nikki didn't deserve one. I think her dying would have been a better fate than dealing with the trauma that happened afterward and all her friends' deaths. I felt so bad for her at the end.
+                </p>
+                <img src="https://i.pinimg.com/736x/28/9b/00/289b0096712fc386f6b8e33150557ece.jpg" style="float: right; max-width: 200px; margin: 5px; opacity: 95%; border: 1.5px solid black;">
+                <p>Isn't the way Bear thinks so scary? Nikki is constantly in battle with the Wish version of herself, fighting back for control of her own body, and he never does anything about it. She begged him to kill her but he only cared about himself. He wanted to pretend that everything was okay and didn't care abotu what happened to the actual Nikki. There's actual people in real life that think like this, that only care about getting what they want not considering how it impacts others. I'm glad that every single discussion I've seen online agree Bear is irredemable and he was 100% in the wrong.
+                </p>
+                <p>But yeah. This is your PSA to see the movie if you haven't. <em>"wow popular romance movie eww im not some normie"</em> i thought that too but i was so wrong this is a MUST watch alongside popular indie movies <b>Backrooms</b> and <del>The Amazing Digital Circus</del> <b>Iron Lung</b> <small>(though I haven't seen the latter)</small>
+                </p>
+                </div>
+        </article>
+    </div>
+    </div>
+    </div>
+          <div class="layer1" style="margin-top: 7px; background-color: #fcedba;">
+          <p style="text-align: center; user-select: none;">
+            programmed by sodahaunted.
+            hosted by <a class="link" href="https://neocities.org/"><b style="color: #DDB159;">Neocities</b></a> for free. est 2024
+            <br><img src="https://boypussy.neocities.org/layout/archive/dividersarch/mimis.gif" style="border: none;">
+          </p>
+        </div>
+  </div>
+</body>
+</html>
