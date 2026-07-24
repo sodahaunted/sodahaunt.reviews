@@ -17,4 +17,6 @@ This site was built with minimal UI on purpose to mimic the old 2000's web era!
 
 Currently features the main page and one full-length review.
 
+Photos for movie posters were found on Pinterest, Wikimedia, Amazon, Ebayimg, and VintageMoviePosters.
+
 This site is hosted by https://neocities.org.
