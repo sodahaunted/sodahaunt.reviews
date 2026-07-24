@@ -10,7 +10,7 @@ Features:
 - Reactive UI
 - Watchlist for TV shows/movies/Anime
 - Movie poster gallery
-- Separate pages for full-length reviews and homepage
+- Separate pages for homepage and review
 <br>
 
 This site was built with minimal UI on purpose to mimic the old 2000's web era!
