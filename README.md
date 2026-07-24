@@ -19,4 +19,4 @@ Currently features the main page and one full-length review.
 
 Photos for movie posters were found on Pinterest, Wikimedia, Amazon, Ebayimg, and VintageMoviePosters.
 
-This site is hosted by https://neocities.org/, and was created for https://stardance.hackclub.com/
+This site is a project for <a href="https://stardance.hackclub.com/">Hack Club Stardance</a> and is hosted by <a href="https://neocities.org/">Neocities.</a>
