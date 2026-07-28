@@ -2,9 +2,11 @@
 
 <img src="https://sodahaunt.neocities.org/photos/banner.png" style="width: 400px; text-align: center;">
 
-<a href="https://sodahaunt.neocities.org/reviews">[View the site here!]</a>
+A basic webpage built with HTML and CSS. Inspired by 90's vintage and 2000's old web aesthetics. 
 
-A basic webpage built with HTML and CSS. Inspired by 90's vintage and 2000's old web aesthetics. The layout is inspired by old websites from the 1990s to 2000s, where webpages mainly consisted of text boxes and images with minimal styling.
+Inspired by old websites from the 1990s to 2000s, where webpages mainly consisted of text boxes and images with minimal styling.
+
+<a href="https://sodahaunt.neocities.org/reviews">[View the site here!]</a>
 
 Features: 
 - Reactive UI
